@@ -1,0 +1,38 @@
+---
+title: Global Passport & Visa Biometric Photo Specifications
+homepage: https://github.com/Jeazun/global-id-photo-specs
+category: ImageProcessing
+description: "Machine-readable JSON specification dataset of official passport, visa, e-travel authorization (U.S. DS-160/CEAC, U.S. Passport, Schengen Type C, EU ETIAS/EES, UK ETA, Canada, Germany, France, Japan, South Korea, Taiwan, Brazil, Saudi Arabia, Vietnam), and civil-ID biometric photo rules across 15 jurisdictions. Covers physical millimeter sizes, 300 DPI pixel matrices, upload KB ceilings, biometric chin-to-crown head-height ratios, background hex targets, and eyeglasses rules compiled from public ICAO 9303 and consular guidelines."
+version: "1.0.0"
+keywords:
+  - biometrics
+  - passport photo
+  - visa photo
+  - ICAO 9303
+  - image processing
+  - computer vision
+  - DPI
+  - JSON
+image:
+temporal: 2026 to present
+spatial: Worldwide (15 major jurisdictions)
+access_level: public
+copyrights: "MIT License; compiled from publicly published consular and ICAO 9303 photo guidelines."
+accrual_periodicity: Irregular (updated as consular portal specs change)
+specification: https://github.com/Jeazun/global-id-photo-specs#quick-reference-matrix
+data_quality: true
+data_dictionary: https://github.com/Jeazun/global-id-photo-specs/blob/main/specs.json
+language: en
+license: MIT
+publisher:
+  - name: Jeazun
+    web: https://github.com/Jeazun/global-id-photo-specs
+organization:
+  - name: global-id-photo-specs
+    web: https://github.com/Jeazun/global-id-photo-specs
+issued_time: 2026.12
+sources:
+  - name: Machine-readable specs JSON
+    access_url: https://raw.githubusercontent.com/Jeazun/global-id-photo-specs/main/specs.json
+  - name: Documentation and DPI formulas
+    access_url: https://raw.githubusercontent.com/Jeazun/global-id-photo-specs/main/README.md
